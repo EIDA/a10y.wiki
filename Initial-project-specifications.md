@@ -1,6 +1,8 @@
 # Main interface view
 
-![a10y main interface](https://github.com/EIDA/a10y/assets/1147747/7700ac53-ab0a-4881-9d88-f65e381efd21)
+![a10y main interface](https://github.com/EIDA/a10y/assets/1147747/13c1413c-e7fe-471d-b6ba-fdeb3ffe0c37)
+
+
 
 # Some constraints to keep in mind
 
