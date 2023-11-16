@@ -6,7 +6,15 @@
 
 The project should be straightforward to install on any  system (windows, mac, linux).
 
-The UI could be in a terminal, because it's super cool.
+Consider modern programming languages that create easy deployment to user like Go.
+
+If python, consider using the [pyinstaller project](https://pyinstaller.org/en/stable/)
+
+The UI could be in a terminal, because it's super cool. There are libraries for this like
+
+* https://github.com/Textualize/textual
+* https://github.com/bczsalba/pytermgui
+* https://github.com/jwlodek/py_cui
 
 # User story
 
